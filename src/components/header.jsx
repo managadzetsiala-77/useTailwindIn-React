@@ -1,6 +1,6 @@
 import React from 'react'
 
-const header = () => {
+const Header = () => {
   return (
     <header className="h-77.25 bg-[url(images/bg-header-desktop.png)] bg-cover flex justify-center items-end pb-14">
     <img src="images/logo.svg" alt="logo" />
@@ -8,4 +8,4 @@ const header = () => {
   )
 }
 
-export default header
+export default Header
