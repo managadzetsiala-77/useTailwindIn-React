@@ -55,12 +55,12 @@ const Main = () => {
                 <p className="w-80 text-center justify-start text-gray-400 text-base font-normal font-['Bai_Jamjuree'] leading-6 tracking-tight">Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
                 </div>
                 <div className="flex flex-col items-center ">
-                <img className="w-11 h-10 " src="images/icon-text.svg" alt="blacklist" />
+                <img className="w-9 h-8 " src="images/icon-text.svg" alt="blacklist" />
                 <h4 className="w-80 text-center justify-start text-zinc-600 text-3xl font-semibold font-['Bai_Jamjuree_SemiBold'] mt-10 mb-4.5">Create blacklists</h4>
                 <p className="w-80 text-center justify-start text-gray-400 text-base font-normal font-['Bai_Jamjuree'] leading-6 tracking-tight">Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
                 </div>
                 <div className="flex flex-col items-center ">
-                <img className="w-11 h-10 " src="images/icon-preview.svg" alt="blacklist" />
+                <img className="w-[49.61] h-[31.89] " src="images/icon-preview.svg" alt="blacklist" />
                 <h4 className="w-80 text-center justify-start text-zinc-600 text-3xl font-semibold font-['Bai_Jamjuree_SemiBold'] mt-10 mb-4.5">Create blacklists</h4>
                 <p className="w-80 text-center justify-start text-gray-400 text-base font-normal font-['Bai_Jamjuree'] leading-6 tracking-tight">Ensure sensitive information never makes its way to your clipboard by excluding certain sources.</p>
                 </div>
